@@ -16,10 +16,10 @@ Model is deliberately **not** a networking client, database layer, cache, async 
 
 It composes with the rest of White Label but has no runtime dependency on it:
 
-- [`white-label-view`](https://github.com/bshack/white-label-view) can render Model state and react to `change` events.
-- [`white-label-mediator`](https://github.com/bshack/white-label-mediator) can receive namespaced Model events.
-- [`white-label-router`](https://github.com/bshack/white-label-router) can turn URLs into intent that updates state.
-- [`generator-white-label`](https://github.com/bshack/white-label) scaffolds a project that uses them together.
+- [`white-label-view`](https://github.com/Shackelford-Creative/white-label-view) can render Model state and react to `change` events.
+- [`white-label-mediator`](https://github.com/Shackelford-Creative/white-label-mediator) can receive namespaced Model events.
+- [`white-label-router`](https://github.com/Shackelford-Creative/white-label-router) can turn URLs into intent that updates state.
+- [`generator-white-label`](https://github.com/Shackelford-Creative/white-label) scaffolds a project that uses them together.
 
 ## Requirements
 

@@ -32,10 +32,10 @@
     "test:browser-types": "tsc -p tsconfig.browser-consumer.json",
     "test:browser": "node --test test/browser/*.test.js"
   },
-  "repository": {"type": "git", "url": "git+https://github.com/bshack/white-label-model.git"},
-  "author": {"name": "Bill Shackelford", "url": "https://github.com/bshack"},
+  "repository": {"type": "git", "url": "git+https://github.com/Shackelford-Creative/white-label-model.git"},
+  "author": {"name": "Shackelford Creative, LLC", "url": "https://github.com/Shackelford-Creative"},
   "license": "MIT",
-  "bugs": {"url": "https://github.com/bshack/white-label-model/issues"},
+  "bugs": {"url": "https://github.com/Shackelford-Creative/white-label-model/issues"},
   "homepage": "https://whitelabeljs.org/docs/model/",
   "devDependencies": {
     "@babel/core": "8.0.7",
